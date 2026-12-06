@@ -495,6 +495,74 @@ body.kasif-modu .koltuk,body.kasif-modu .tapu-alan,body.kasif-modu .ust-btn{filt
 .r-em{height:.82em;width:1.09em;margin-left:.12em;vertical-align:-.04em;overflow:visible;align-self:center}
 .son-olay{max-width:80%;text-align:center;font-size:calc(var(--b)*0.016);color:#5a4a38;font-style:italic;min-height:1.3em}
 #kutlama{position:fixed;inset:0;z-index:60;pointer-events:none}
+/* ---------- 1.4 oyun ayarları ---------- */
+#ayarlar .perde{z-index:70}
+#ay{width:min(820px,94vw);height:min(600px,90vh);display:flex;flex-direction:column;background:var(--parsomen);border:3px solid var(--altin-k);border-radius:14px;box-shadow:0 20px 60px #000;color:#2a2118;overflow:hidden;color-scheme:light}
+#ay .bas{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cg fill='none' stroke='%23f4dc8c' stroke-width='.9' opacity='.08'%3E%3Cpath d='M20 0l10 10-10 10-10-10Z'/%3E%3Cpath d='M0 20l10 10-10 10-10-10ZM40 20l10 10-10 10-10-10Z'/%3E%3C/g%3E%3Cg fill='%23f4dc8c' opacity='.1'%3E%3Ccircle cx='20' cy='10' r='1.6'/%3E%3Ccircle cx='0' cy='30' r='1.6'/%3E%3Ccircle cx='40' cy='30' r='1.6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(#5a2480,#3a1258);background-size:40px 40px,auto;color:#f4dc8c;padding:13px 22px;display:flex;align-items:baseline;gap:12px;border-bottom:3px solid var(--altin-k)}
+#ay .bas h2{margin:0;font-size:23px;letter-spacing:.04em;color:#f4dc8c}#ay .bas span{margin-left:auto;font-size:13px;opacity:.8}
+#ay .ana{flex:1;display:flex;min-height:0}
+#ay .yan{width:210px;flex:none;background:#ebe0c4;border-right:1px solid #cdb98c;padding:12px 0}
+#ay .yan button{display:block;width:100%;text-align:left;font:inherit;padding:12px 20px;font-size:16px;color:#5a4a30;background:none;border:0;border-left:4px solid transparent;cursor:pointer}
+#ay .yan button:hover{background:#f1e8d2}
+#ay .yan button.on{background:var(--parsomen);color:var(--mor);font-weight:700;border-left-color:var(--mor)}
+#ay .ic{flex:1;padding:18px 26px 24px;overflow:auto;scrollbar-width:thin;scrollbar-color:#b8a070 transparent}
+#ay h3{margin:0 0 12px;font-size:21px;color:var(--mor)}
+#ay .ayar{display:flex;align-items:center;gap:18px;padding:13px 0;border-top:1px solid #dccfae}
+#ay .ayar .m{flex:1}#ay .ayar h4{margin:0 0 3px;font-size:16.5px;color:#2a2118}#ay .ayar p{margin:0;font-size:13px;color:#7a6a50;line-height:1.35}
+#ay .sec{display:inline-flex;border:1px solid #b8a070;border-radius:8px;overflow:hidden;flex:none}
+#ay .sec button{font:inherit;font-weight:600;font-size:13.5px;padding:6px 12px;background:#f6eedb;border:0;border-left:1px solid #d8c8a0;color:#5a4a30;cursor:pointer}
+#ay .sec button:first-child{border-left:0}#ay .sec button:hover{background:#efe3c4}#ay .sec button.on{background:var(--mor);color:#f4dc8c}
+#ay .anahtar{width:46px;height:24px;border-radius:12px;background:#c8b890;position:relative;flex:none;border:0;cursor:pointer;transition:background .2s}
+#ay .anahtar:after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 2px #0005;transition:left .2s}
+#ay .anahtar.on{background:#3a8a4a}#ay .anahtar.on:after{left:25px}
+#ay .alt-ayar{margin:-4px 0 0 22px;padding:10px 0 12px 16px;border-left:3px solid #c9a03a;display:flex;align-items:center;gap:18px}
+#ay .alt-ayar .m{flex:1}#ay .alt-ayar h4{margin:0 0 3px;font-size:15px}#ay .alt-ayar p{margin:0;font-size:12.5px;color:#7a6a50}
+#ay .cati-bas{font-weight:700;font-size:15px;margin:16px 0 8px;padding-top:12px;border-top:1px solid #dccfae}
+#ay .catilar{display:grid;grid-template-columns:1fr 1fr;gap:7px 10px}
+#ay .ct{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:center;background:#fffaf0;border:1px solid #e3d6b6;border-radius:8px;padding:7px 10px;transition:opacity .3s,filter .3s}
+#ay .ct.kapali{opacity:.4;filter:grayscale(1)}
+#ay .ct .renk{grid-row:1/3;display:flex;gap:3px}#ay .ct .renk i{width:10px;height:28px;border-radius:3px}
+#ay .ct b{font-size:14px}#ay .ct span{font-size:12.5px;color:#7a6a50}
+#ay .cnot{font-size:12.5px;color:#7a6a50;margin:10px 0 0;font-style:italic}
+#ay .yet-k{position:relative;margin-top:4px}
+#ay .yet{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;transition:filter .3s,opacity .3s}
+#ay .yet div{font-size:12.5px;line-height:1.3;background:#fffaf0;border-radius:6px;padding:6px 9px;border-left:4px solid var(--r)}
+#ay .yet div b{display:block;font-size:13.5px;color:#2a2118}
+#ay .yet-k.kapali .yet{filter:grayscale(1) blur(1.5px);opacity:.55}
+#ay .yet-k:after{content:"Kapalı";position:absolute;inset:-4px;background:#f4ecd8aa;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:700;letter-spacing:.1em;color:#7a6a50;opacity:0;pointer-events:none;transition:opacity .3s}
+#ay .yet-k.kapali:after{opacity:1}
+#ay .kilitn{display:flex;align-items:center;gap:8px;font-size:13.5px;color:#7a5a12;background:#f6e6b8;border:1px solid #d8b860;border-radius:8px;padding:7px 12px;margin-bottom:12px}
+#ay.salt .sec button:not(.on){opacity:.45}#ay.salt .sec,#ay.salt .anahtar{pointer-events:none;filter:saturate(.6)}
+#ay .alt{display:flex;align-items:center;gap:10px;padding:11px 22px;border-top:1px solid #cdb98c;background:#efe5cb}
+#ay .alt .btn{font-size:16px;padding:7px 18px}#ay .alt .sag{margin-left:auto;display:flex;gap:10px}#ay .ozet{font-size:12.5px;color:#7a6a50}
+@media (max-width:900px){#ay .yan{width:150px}#ay .yan button{padding:10px 14px;font-size:14.5px}#ay .ic{padding:14px 16px}#ay .ayar{flex-wrap:wrap;gap:8px}#ay .ayar .m{flex-basis:100%}#ay .alt-ayar{flex-wrap:wrap}#ay .alt .btn{font-size:14px;padding:6px 12px}#ay .ozet{display:none}}
+.k-ayar{display:flex;align-items:center;justify-content:center;gap:12px;margin:4px 0 10px;font-size:14px;color:#5a4a30}
+.k-ayar .k-oz{font-style:italic}
+.menu .tur-sayac{font-size:13px;color:#e8d8b0;padding:3px 10px;border:1px solid #6b4a1e;border-radius:12px;background:#0004;align-self:center}
+.kt-isim{position:relative}
+.kt-yet{position:absolute;right:5px;top:50%;transform:translateY(-50%);max-width:42%;font-size:calc(var(--b)*0.0105);line-height:1.15;padding:2px 6px;border-radius:5px;background:var(--yr);color:#fff;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-family:inherit}
+.kt-yet.pasif{background:#8a8070;opacity:.7;text-decoration:line-through}
+.kt-yetenek{margin-top:10px;font-size:15px;background:#fff6dc;border:1px solid #d8b860;border-radius:8px;padding:6px 10px;animation:klGel .5s both}
+/* oyun sonu istatistikleri */
+.zafer-uyari{position:fixed;left:50%;top:14%;transform:translateX(-50%);z-index:65;min-width:340px;background:var(--parsomen);border:3px solid var(--altin-k);border-top:8px solid var(--pr);border-radius:12px;box-shadow:0 14px 40px #000c;padding:12px 22px 14px;text-align:center;color:#2a2118;animation:zuGel 4.2s ease both;pointer-events:none}
+.zafer-uyari .zu-ust{font-size:13px;letter-spacing:.35em;color:#a02020;font-weight:700}
+.zafer-uyari .zu-ad{display:flex;align-items:center;justify-content:center;gap:8px;font-size:22px;margin:4px 0}
+.zafer-uyari .zu-nokta{width:16px;height:16px;border-radius:50%;background:var(--pr);box-shadow:0 0 0 2px #fff,0 0 0 3px #0003}
+.zafer-uyari .zu-yazi{font-size:16px}
+.zafer-uyari .zu-cati{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+.zafer-uyari .zu-cati span{font-size:12.5px;background:#fff6dc;border:1px solid #d8b860;border-radius:10px;padding:2px 9px}
+@keyframes zuGel{0%{opacity:0;transform:translate(-50%,-30px) scale(.9)}8%{opacity:1;transform:translate(-50%,0) scale(1.04)}12%{transform:translate(-50%,0) scale(1)}88%{opacity:1}100%{opacity:0;transform:translate(-50%,-12px)}}
+.tk-eski{text-decoration:line-through;opacity:.5;font-size:.7em;margin-right:3px}
+.tk-yetnot{margin:5px 8px 0;font-size:calc(var(--b)*0.0125);line-height:1.25;color:#fff;background:var(--yr);border-radius:5px;padding:3px 6px;text-align:center}
+.ist-tablo{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 12px}
+.ist-tablo th,.ist-tablo td{padding:5px 8px;border-bottom:1px solid #e0d2ae;text-align:right}
+.ist-tablo th:first-child,.ist-tablo td:first-child{text-align:left}
+.ist-tablo td i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.ist-grafik{background:#fffaf0;border:1px solid #e0d2ae;border-radius:8px;padding:6px 8px;margin-bottom:12px}
+.ist-oduller{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-bottom:12px}
+.ist-oduller div{background:#fffaf0;border:1px solid #e0d2ae;border-left:4px solid var(--r);border-radius:8px;padding:7px 10px;font-size:13px}
+.ist-oduller b{display:block;font-size:14.5px;color:var(--mor)}
+
 .kt-perde{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden;animation:ktSol .4s ease-out}
 .kt-perde.buyuk{background:radial-gradient(circle,#0006,#000c)}
 .kt-perde.kucuk{background:radial-gradient(circle,#0003,#0007)}
@@ -623,13 +691,16 @@ body.dar .kt-tapular:not(:empty){display:flex}
   <div class="koltuk k3" id="koltuk3"></div>
   <div class="tapu-alan k0" id="tapular0"></div><div class="tapu-alan k1" id="tapular1"></div><div class="tapu-alan k2" id="tapular2"></div><div class="tapu-alan k3" id="tapular3"></div>
   <div class="menu">
+    <span class="tur-sayac" id="turSayac" style="display:none"></span>
     <button class="ust-btn" onclick="kurallariGoster()" data-dil="kurallar">Kurallar</button>
+    <button class="ust-btn" onclick="ayarlarAc(true)" data-dil="ayarlar">Ayarlar</button>
     <button class="ust-btn" onclick="oyunuBitirSor()" data-dil="oyunu_bitir">Oyunu bitir</button>
     <button class="ust-btn" onclick="kurulumGoster()" data-dil="yeni_oyun">Yeni oyun</button>
   </div>
 </div>
 <div id="pencere"></div>
 <div id="kutlama"></div>
+<div id="ayarlar"></div>
 
 <script>
 /* =====================================================================
@@ -1028,7 +1099,7 @@ const KART_RESIM = {
    Oyundaki yazılar burada toplanır. Yeni dil eklemek için DIL'e aynı anahtarlarla bir blok eklenir (ör. en). */
 const DIL = {
   tr: {
-    kurallar: "Kurallar", oyunu_bitir: "Oyunu bitir", yeni_oyun: "Yeni oyun",
+    kurallar: "Kurallar", ayarlar: "Ayarlar", oyunu_bitir: "Oyunu bitir", yeni_oyun: "Yeni oyun",
     zar_at: "Zar at", tekrar_at: "Tekrar at", turu_bitir: "Turu bitir", takas: "Takas", takas_kilitli: "Takas · {n}. turda",
     satin_al: "Satın al", gec: "Geç", tamam: "Tamam", kule_dik: "Kule dik", kale_dik: "Kale dik",
     cift_icin_at: "Çift için at", ode_cik: "{n} öde, çık", af_mektubu: "Af mektubu", bosluk: "Boşluk",
@@ -1111,6 +1182,8 @@ const oyuncu = id => G.oyuncular[id];
 const karistir = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
 function yeniOyun(ayarlar) {
+  const A = {...SECENEK};
+  Object.assign(AYAR, {baslangicParasi: A.baslangicParasi, baslangicBonusu: A.baslangicBonusu, surgunCikisUcreti: A.surgunCikisUcreti});
   G = {
     oyuncular: ayarlar.map((a, i) => ({id:i, ad:a.ad, piyon:a.piyon, bot:a.bot, renk:a.renk || OYUNCU_RENKLERI[i],
       para:AYAR.baslangicParasi, konum:0, surgunde:false, surgunTur:0, af:0, iflas:false})),
@@ -1119,7 +1192,10 @@ function yeniOyun(ayarlar) {
   };
   bekleyen = null; mesgul = false; secili = null; sonIstem = "";
   for (let i = 0; i < 4; i++) tapuIzi[i] = null;
+  G.ayar = A; G.raund = 1;
   log(`Oyun başladı! Herkes ${para(AYAR.baslangicParasi)} ile yola çıkıyor.`);
+  if (A.rastgele) tapulariDagit(A.rastgeleSayi);
+  istKur();
   render(); botDevam();
 }
 
@@ -1143,7 +1219,8 @@ function mulkDegeri(p) {
 function vergiTutari(p) {
   const m = mulkDegeri(p);
   if (m === 0) return 0;
-  return Math.min(VERGI_EN_COK, Math.max(VERGI_EN_AZ, Math.round(m * VERGI_ORAN)));
+  const v = Math.min(VERGI_EN_COK, Math.max(VERGI_EN_AZ, Math.round(m * VERGI_ORAN)));
+  return yetenekAktif(p, "Roma") ? v - Math.min(200, Math.round(v * .2)) : v;
 }
 // takas ilk 5 tur kapalı
 const TAKAS_ACILIS_TURU = 5;
@@ -1153,7 +1230,13 @@ const botTakasAcik = () => (G.turNo || 0) >= TAKAS_ACILIS_TURU * G.oyuncular.len
 // çatı (İberya, Angevin…) kurulduysa o çatının bütün kiraları 1.5 katı
 const catiOf = k => k.tur === "ticaret" ? "Mare Mercatorum" : k.tur === "sehir" ? ULKELER[k.ulke].cati : null;
 const catiKurulu = k => k.sahip !== null && catiOf(k) !== null && catiTam(k.sahip, catiOf(k));
-function kira(k) { const m = kiraHam(k); return catiKurulu(k) ? Math.round(m * AYAR.catiCarpani) : m; }
+function kira(k) {
+  let m = kiraHam(k); if (catiKurulu(k)) m = Math.round(m * AYAR.catiCarpani);
+  const o = k.sahip !== null ? oyuncu(k.sahip) : null;
+  if (o && k.tur === "sehir" && k.ulke === "Fransa" && k.seviye === 5 && yetenekAktif(o, "Fransa")) m = Math.round(m * 1.15);
+  if (o && k.tur === "ticaret" && yetenekAktif(o, "Venedik")) m = Math.round(m * 1.2);
+  return m;
+}
 function kiraHam(k) {
   let m;
   if (k.tur === "ticaret") {
@@ -1165,14 +1248,14 @@ function kiraHam(k) {
 // inşa sadece bu tur üzerine gelinen kendi şehrinde yapılabilir
 function insaEdilebilir(p, k) {
   return k.tur === "sehir" && k.sahip === p.id && G.insaKare === k.i && suanki() === p && tamSet(p.id, k.ulke) && k.seviye < 5 &&
-    p.para >= yapiMaliyeti(k, k.seviye + 1);
+    p.para >= insaMaliyeti(p, k, k.seviye + 1);
 }
 function satilabilir(p, k) {
   return k.sahip === p.id && k.seviye > 0;
 }
 function insaEt(p, k) {
-  const m = yapiMaliyeti(k, k.seviye + 1);
-  p.para -= m; k.seviye++;
+  const m = insaMaliyeti(p, k, k.seviye + 1);
+  p.para -= m; k.seviye++; if (ist(p)) ist(p).insa++;
   log(`${p.ad}, ${k.ad} şehrine ${k.seviye === 5 ? "kale" : "gözcü kulesi"} dikti (−${para(m)}).`);
 }
 // satış oranları (1.2): kule ve kale %70, şehir ve liman %50
@@ -1361,7 +1444,7 @@ function iflasEt(p, neden = "") {
   if (kalan.length === 1) oyunuBitir();
 }
 function surguneGonder(p) {
-  p.konum = SURGUN_I; p.surgunde = true; p.surgunTur = 0; G.cift = 0;
+  p.konum = SURGUN_I; p.surgunde = true; p.surgunTur = 0; G.cift = 0; if (ist(p)) ist(p).surgun++;
   log(`⛓ ${p.ad} sürgüne gönderildi!`);
 }
 
@@ -1369,6 +1452,7 @@ function surguneGonder(p) {
 function baslangicBonusuVer(p, nerede = 0) {
   let b = AYAR.baslangicBonusu;
   if (p.bonus > 0) { p.bonus--; b *= 2; log(`🐪 ${p.ad} kervansaray hanı kartını kullandı: bonus 2 katı!`); }
+  if (yetenekAktif(p, "İspanya")) { b += 50; log(`⚓ Hazine Filosu: ${p.ad} +50 fazladan aldı.`); }
   p.para += b; log(`${p.ad} Başlangıç karesinden geçti: +${para(b)}`); paraUcur(nerede, b);
 }
 async function ilerle(p, n, hiz = 280) {
@@ -1584,8 +1668,10 @@ async function zarAt() {
     } else {
       p.surgunTur++;
       if (p.surgunTur >= AYAR.surgunMaksTur) {
-        log(`${p.ad} ${AYAR.surgunMaksTur} tur bekledi, ${para(AYAR.surgunCikisUcreti)} ödeyip sürgünden çıkıyor.`);
-        if (await ode(p, AYAR.surgunCikisUcreti, null)) {
+        const su = surgunUcreti(p);
+        log(`${p.ad} ${AYAR.surgunMaksTur} tur bekledi, ${su ? para(su) + " ödeyip " : ""}sürgünden çıkıyor.`);
+        if (await ode(p, su, null)) {
+          surgunPayi(p, su);
           p.surgunde = false; p.surgunTur = 0;
           await ilerle(p, a + b); await kareyeVar(p);
         }
@@ -1609,7 +1695,13 @@ async function zarAt() {
 function turuBitir() {
   if (mesgul || bekleyen || G.bitti || G.faz !== "bitti") return;
   G.cift = 0; G.insaKare = null; G.turNo = (G.turNo || 0) + 1;
+  const onceki = G.sira;
   do { G.sira = (G.sira + 1) % G.oyuncular.length; } while (suanki().iflas);
+  if (G.sira <= onceki) {   // herkes birer kez oynadı: yeni tur
+    G.raund = (G.raund || 1) + 1;
+    if (G.ist) G.ist.servet.push(G.oyuncular.map(o => o.iflas ? 0 : servet(o)));
+    if (G.ayar && G.ayar.turSiniri && G.raund > G.ayar.turSiniri) { oyunuBitir(null, "tur"); return; }
+  }
   G.faz = "zar"; secili = null;
   const p = suanki();
   render(); botDevam();
@@ -1617,9 +1709,11 @@ function turuBitir() {
 
 function surguneOde() {
   const p = suanki();
-  if (!p.surgunde || mesgul || bekleyen || G.faz !== "zar" || p.para < AYAR.surgunCikisUcreti) return;
-  p.para -= AYAR.surgunCikisUcreti; p.surgunde = false; p.surgunTur = 0;
-  log(`${p.ad} ${para(AYAR.surgunCikisUcreti)} ödeyip sürgünden çıktı.`);
+  const su = surgunUcreti(p);
+  if (!p.surgunde || mesgul || bekleyen || G.faz !== "zar" || p.para < su) return;
+  p.para -= su; p.surgunde = false; p.surgunTur = 0;
+  log(su ? `${p.ad} ${para(su)} ödeyip sürgünden çıktı.` : `❄ Sibirya: ${p.ad} ücret ödemeden sürgünden çıktı.`);
+  surgunPayi(p, su);
   render(); botDevam();
 }
 function afKullan() {
@@ -1660,15 +1754,15 @@ async function kareyeVar(p) {
   varisGoster(p, G.kareler[p.konum]);
   await uyku(900);
   const k = G.kareler[p.konum];
-  G.insaKare = k.i;
+  G.insaKare = k.i; if (G.ist) G.ist.kare[k.i].gelis++;
   secili = k.tur === "sans" || k.tur === "kervansaray" ? null : k.i;   // kervansarayda bilgi kutusu açılmaz
   if (k.tur === "sehir" || k.tur === "ticaret") {
-    const fiyat = fiyatOf(k);
+    const fiyat = alisFiyati(p, k);
     if (k.sahip === null) {
       if (p.para >= fiyat) {
         const al = await sor("satin", {k});
         secili = null;
-        if (al) { p.para -= fiyat; k.sahip = p.id; log(`🏛 ${p.ad}, ${k.ad} satın aldı (−${para(fiyat)}).`); render(); await formKontrol(p); }
+        if (al) { p.para -= fiyat; k.sahip = p.id; log(`🏛 ${p.ad}, ${k.ad} satın aldı (−${para(fiyat)})${fiyat < fiyatOf(k) ? " · %20 indirimli" : ""}.`); render(); await formKontrol(p); }
         else log(`${p.ad}, ${k.ad} şehrini almadı.`);
       } else log(`${p.ad}, ${k.ad} için yeterli paraya sahip değil.`);
     } else if (k.sahip !== p.id) {
@@ -1676,22 +1770,35 @@ async function kareyeVar(p) {
       if (p.sonrakiKira) { m = Math.round(m * p.sonrakiKira); log(p.sonrakiKira > 1 ? `🎪 Panayır: ${p.ad} kirayı 2 katı ödüyor.` : `🤝 Ahi misafirliği: ${p.ad} kiranın yarısını ödüyor.`); p.sonrakiKira = 0; }
       if (p.muaf > 0) { p.muaf--; log(`✉ ${p.ad} elçilik mektubunu kullandı: ${k.ad} kirası ödenmedi.`); m = 0; }
       else if (p.yari > 0) { p.yari--; m = Math.round(m / 2); log(`🛡 ${p.ad} liman kalesini kullandı: kira yarıya indi.`); }
-      if (m > 0) { log(`💰 ${p.ad} → ${s.ad}: ${k.ad} kirası ${para(m)}`); paraKareIpucu = {i: k.i, zaman: Date.now()}; await ode(p, m, s); paraKareIpucu = null; }
+      if (m > 0) { log(`💰 ${p.ad} → ${s.ad}: ${k.ad} kirası ${para(m)}`); paraKareIpucu = {i: k.i, zaman: Date.now()}; const once = p.para; await ode(p, m, s); paraKareIpucu = null; istKira(p, s, k, p.iflas ? once : m); }
+    } else if (k.tur === "ticaret" && yetenekAktif(p, "İngiltere")) {
+      const n = G.kareler.filter(x => x.tur === "ticaret" && x.sahip === p.id).length, b = n >= 4 ? 100 : n === 3 ? 75 : 50;
+      p.para += b; paraUcur(k.i, b); log(`⚓ Kraliyet Donanması: ${p.ad} kendi limanı ${k.ad}'da +${para(b)} aldı.`);
     } else log(`${p.ad} kendi şehri ${k.ad} karesinde.`);
   } else if (k.tur === "sans") {
     await sansCek(p);
   } else if (k.tur === "vergi") {
     const v = vergiTutari(p);
     if (!v) log(`⚖ ${p.ad} vergi karesinde: henüz mülkü yok, vergi yok.`);
-    else { log(`⚖ ${p.ad} vergi ödüyor: mülkleri ${para(mulkDegeri(p))} → vergi ${para(v)}`); await ode(p, v, null); }
+    else {
+      log(`⚖ ${p.ad} vergi ödüyor: mülkleri ${para(mulkDegeri(p))} → vergi ${para(v)}${yetenekAktif(p, "Roma") ? " (Pax Romana indirimi)" : ""}`);
+      if (await ode(p, v, null)) {
+        if (ist(p)) ist(p).vergi += v;
+        const r = yetenekSahibi("Roma");
+        if (r && r !== p) { const pay = Math.round(v * .2); r.para += pay; log(`🏛 Pax Romana: ${r.ad} vergiden ${para(pay)} aldı.`); }
+      }
+    }
   } else if (k.tur === "kasif") {
-    if (p.para >= AYAR.kasifUcreti) {
+    const ku = kasifUcreti(p);
+    if (p.para >= ku) {
       const hedef = await sor("kasif", {});
       if (hedef !== null && hedef !== undefined) {
-        p.para -= AYAR.kasifUcreti;
-        log(`🧭 ${p.ad} ${para(AYAR.kasifUcreti)} ödeyip ${G.kareler[hedef].ad} karesine yolculuk etti.`);
+        p.para -= ku; if (ist(p)) ist(p).kasif++;
+        log(ku ? `🧭 ${p.ad} ${para(ku)} ödeyip ${G.kareler[hedef].ad} karesine yolculuk etti.` : `🧭 Keşifler Çağı: ${p.ad} ücretsiz olarak ${G.kareler[hedef].ad} karesine yolculuk etti.`);
         await kasifUcus(p, hedef);
+        p.kasifIndirim = hedef;
         await kareyeVar(p);
+        p.kasifIndirim = null;
       } else log(`${p.ad} Kâşif karesinde dinlendi.`);
     }
   } else if (k.tur === "surgun") {
@@ -1704,7 +1811,7 @@ async function kareyeVar(p) {
 
 async function sansCek(p) {
   if (G.desteI >= G.deste.length) { G.deste = desteKur(); G.desteI = 0; }
-  const kart = G.deste[G.desteI++];
+  const kart = G.deste[G.desteI++]; if (ist(p)) ist(p).sans++;
   if (kart.tek) G.kullanilanTek.push(kart.resim);
   await sor("kart", {kart});
   log(`📜 Şans: ${kart.metin}`);
@@ -1863,13 +1970,19 @@ async function formKontrol(p) {
   let yeniUlke = null, yeniCati = null, yeniMerkez = false;
   const yeniler = [];
   for (const u of Object.keys(ULKELER)) if (tamSet(p.id, u) && !p.formlar.includes("u:" + u)) { p.formlar.push("u:" + u); yeniUlke = u; yeniler.push(u); }
+  if (G.ayar && G.ayar.yetenek && !p.yetenek && yeniler.length) {   // ilk formlanan ülkenin yeteneği oyun boyunca kalır
+    p.yetenek = yeniler[0]; p.yetenekYeni = yeniler[0];
+    log(`⚑ ${p.ad} yeni bir yetenek kazandı: ${YETENEKLER[p.yetenek].ad} (${p.yetenek}).`);
+  }
   for (const c of TUM_CATILAR()) if (catiTam(p.id, c) && !p.formlar.includes("c:" + c)) { p.formlar.push("c:" + c); yeniCati = c; }
   // Merchants' Center: dört limanın hepsi aynı oyuncuda (kira bonusu yok)
   if (G.kareler.filter(k => k.tur === "ticaret").every(k => k.sahip === p.id) && !p.formlar.includes("m")) { p.formlar.push("m"); yeniMerkez = true; }
   if (yeniMerkez) { log(`⚓ ${p.ad} dört limanın hepsine sahip oldu: Merchants' Center!`); await kutlama(p, "merchant", "Merchants' Center", yeniler, true); }
   if (yeniCati) { log(`${p.ad} ${yeniCati} çatısını kurdu! Kiraları artık 1.5 katı.`); await kutlama(p, "cati", yeniCati, yeniler, yeniMerkez); }
   else if (yeniUlke) { log(`⚑ ${p.ad} ${FORM_ADI[yeniUlke] || yeniUlke} topraklarının tamamına sahip oldu!`); await kutlama(p, "ulke", yeniUlke, yeniler); }
+  p.yetenekYeni = null;
   render();
+  zaferKontrol();
 }
 
 // kutlamada görünen ad (ülke anahtarı değişmeden)
@@ -1916,6 +2029,7 @@ async function kutlama(p, tur, ad, yeniler = [], yeniMerkez = false) {
       <div class="kt-alt-yazi"><b>${p.ad}</b> ${merkezMi ? "dört limanın hepsine sahip!" : buyuk ? "imparatorluğunu kurdu!" : "bütün şehirlere sahip!"}</div>
       <div class="kl">${liste.map((x, i) => `<div class="kl-s" style="animation-delay:${klBas + i * .35}s"><span class="kl-ad">${x.ad}</span><span class="kl-eski">${x.eski}</span><span class="kl-ok">➜</span><b class="kl-yeni" data-e="${x.eski}" data-y="${x.yeni}" data-g="${klBas + .2 + i * .35}">${x.eski}</b>${RS}</div>`).join("")}</div>
       <div class="kt-not">${merkezMi ? "Ticaret yolları senin elinde." : tur === "cati" ? "Bu çatıdaki bütün kiraların 1.5 katına çıktı!" : "Artık burada kule dikebilirsin."}</div>
+      ${p.yetenekYeni && !merkezMi ? `<div class="kt-yetenek" style="animation-delay:${klBas + liste.length * .35 + .3}s"><b>Yeni yetenek: ${YETENEKLER[p.yetenekYeni].ad}</b><br>${YETENEKLER[p.yetenekYeni].acik}</div>` : ""}
     </div>
     <div class="kt-kivilcim">${kivilcim}</div></div>`;
   el.querySelectorAll(".kl-yeni").forEach(b => setTimeout(() => {
@@ -2001,7 +2115,7 @@ function botInsa(p) {
   for (let tekrar = 0; tekrar < 6; tekrar++) {
     const k = G.insaKare !== null && G.insaKare !== undefined ? G.kareler[G.insaKare] : null;
     if (!k || !insaEdilebilir(p, k)) break;
-    const maliyet = yapiMaliyeti(k, k.seviye + 1);
+    const maliyet = insaMaliyeti(p, k, k.seviye + 1);
     const yedek = sv === "Kolay" ? 500 : botYedek(p) * (sv === "Zor" && k.seviye < 3 ? .6 : 1);
     if (p.para - maliyet < yedek) break;
     insaEt(p, k);
@@ -2013,8 +2127,8 @@ function botSurgundenCik(p) {
   if (sv === "Kolay") return p.para > 800;
   const bosKalan = G.kareler.filter(k => (k.tur === "sehir" || k.tur === "ticaret") && k.sahip === null).length;
   const t = botTehlike(p);
-  if (bosKalan >= 6) return p.para - AYAR.surgunCikisUcreti >= botYedek(p) * .5;
-  return t.genel < 250 && p.para - AYAR.surgunCikisUcreti >= botYedek(p);
+  if (bosKalan >= 6) return p.para - surgunUcreti(p) >= botYedek(p) * .5;
+  return t.genel < 250 && p.para - surgunUcreti(p) >= botYedek(p);
 }
 // Kâşif: ücret karşılığı gidilecek en iyi kare (seti tamamlayan şehir ya da kule dikilecek şehir)
 // Kâşif (1.2): başkasının satın aldığı karelere ve vergiye gidilemez; kendi karelerin, boş kareler, Şans ve köşeler serbest
@@ -2024,7 +2138,7 @@ function kasifGidilebilir(p, k) {
   return true;
 }
 function botKasifHedef(p) {
-  if (botSeviye(p) === "Kolay" || p.para < AYAR.kasifUcreti + 100) return null;
+  if (botSeviye(p) === "Kolay" || p.para < kasifUcreti(p) + 100) return null;
   let enIyi = null, puan = 0;
   for (const k of G.kareler) {
     if (!kasifGidilebilir(p, k)) continue;
@@ -2113,6 +2227,7 @@ function takasKazanc(t, o) {
 // bot gelen teklifi kabul eder mi?
 function botTakasCevap(b, t) {
   if (!botTakasAcik()) return {kabul: false, neden: "ilk 5 turda takas yapmıyor"};
+  if (t.al.kareler.length && zaferYakin(oyuncu(t.kimden))) return {kabul: false, neden: "zafere bu kadar yakınken sana tapu vermek istemiyor"};
   const sv = botSeviye(b), benim = takasKazanc(t, b), onun = takasKazanc(t, oyuncu(t.kimden));
   const kalanPara = b.para - t.al.para + t.ver.para;
   if (kalanPara < (sv === "Kolay" ? 0 : botYedek(b) * .4)) return {kabul: false, neden: "parasını riske atmak istemiyor"};
@@ -2164,6 +2279,7 @@ async function botTakasTur(p) {
   if (p.sonTakas !== undefined && G.turNo - p.sonTakas < 2) return;
   const t = botTakasOner(p); if (!t) return;
   const h = oyuncu(t.kime);
+  if (t.ver.kareler.length && zaferYakin(h)) return;   // zafere yakın oyuncuya tapu verme
   if (!h.bot) {
     if (h.sonTeklifAldi !== undefined && G.turNo - h.sonTeklifAldi < 3 * G.oyuncular.length) return;   // insana sık teklif yok
     h.sonTeklifAldi = G.turNo;
@@ -2321,7 +2437,7 @@ function takasSor(t) {
 }
 
 function botKarari(p, tur, veri) {
-  if (tur === "satin") return botAlmali(p, veri.k);
+  if (tur === "satin") return p.para >= alisFiyati(p, veri.k) && (botAlmali(p, veri.k) || alisFiyati(p, veri.k) < fiyatOf(veri.k) && p.para - alisFiyati(p, veri.k) >= botYedek(p) * .6);
   if (tur === "kasif") return botKasifHedef(p);
   return true;
 }
@@ -2349,16 +2465,30 @@ function botDevam() {
 }
 
 /* ---------- oyun sonu ---------- */
-function oyunuBitir() {
+function oyunuBitir(kazanan = null, neden = "") {
+  if (G.bitti) return;
   G.bitti = true; bekleyen = null;
+  if (G.ist) G.ist.servet.push(G.oyuncular.map(o => o.iflas ? 0 : servet(o)));
+  G.kazanan = kazanan ? kazanan.id : null; G.bitisNedeni = neden;
+  log(`🏆 Oyun bitti! Kazanan: ${oyunSirasi()[0].ad}`);
+  render(); oyunuBitirEkrani();
+}
+function oyunSirasi() {
   const sira = [...G.oyuncular].sort((a, b) => (a.iflas - b.iflas) || servet(b) - servet(a));
-  log(`🏆 Oyun bitti! Kazanan: ${sira[0].ad}`);
-  render();
+  if (G.kazanan !== null && G.kazanan !== undefined) { const k = oyuncu(G.kazanan); sira.splice(sira.indexOf(k), 1); sira.unshift(k); }
+  return sira;
+}
+function oyunuBitirEkrani() {
+  const sira = oyunSirasi(), neden = G.bitisNedeni;
+  const aciklama = neden === "cati" ? `${sayilanCatilar(sira[0]).length} çatı kurarak kazandı: ${sayilanCatilar(sira[0]).map(c => c === "Roma" ? "Roma İmparatorluğu" : c).join(", ")}.`
+    : neden === "tur" ? `${G.ayar.turSiniri} tur doldu, en zengin oyuncu kazandı.` : "";
   pencereAc(`<h2>Oyun Bitti</h2>
     <p style="text-align:center;font-size:20px">🏆 <b>${sira[0].ad}</b> imparatorluğun efendisi oldu!</p>
+    ${aciklama ? `<p style="text-align:center;margin-top:-6px">${aciklama}</p>` : ""}
     <ol class="sonuc">${sira.map(o => `<li>${o.ad} — ${o.iflas ? "iflas etti" : "servet: " + para(servet(o))}</li>`).join("")}</ol>
     <p class="not">Servet = nakit + şehirlerin fiyatı + dikilen kule ve kalelerin maliyeti.</p>
     <div style="text-align:center;margin-top:12px"><button class="btn altin" onclick="kurulumGoster()">Yeni oyun</button>
+    <button class="btn" onclick="istatistikGoster()">İstatistikler</button>
     <button class="btn gri" onclick="pencereKapat()">Tahtaya bak</button></div>`);
 }
 function oyunuBitirSor() {
@@ -2641,6 +2771,30 @@ function vergiKartHTML(p) {
     : `<div class="vk-bos">Henüz hiç tapun yok.<br><b>Vergi ödemiyorsun.</b></div>`}
   </div>`;
 }
+// tapu kartında yeteneğin değiştirdiği fiyatlar: eski fiyat üstü çizili, yanında yenisi
+const tkAlici = k => G && !G.bitti && k.sahip === null && G.oyuncular ? suanki() : null;
+function tkFiyat(k) {
+  const a = tkAlici(k), f = fiyatOf(k), y = a ? alisFiyati(a, k) : f;
+  return y < f ? `<span class="tk-eski">${f}</span>${para(y)}` : para(f);
+}
+function tkYapi(k, sv) {
+  const f = yapiMaliyeti(k, sv), o = G && k.sahip !== null ? oyuncu(k.sahip) : null, y = o ? insaMaliyeti(o, k, sv) : f;
+  return y < f ? `<span class="tk-eski">${f}</span>${para(y)}` : para(f);
+}
+function tkYetNot(k) {
+  if (!G || !G.ayar || !G.ayar.yetenek) return "";
+  const o = k.sahip !== null ? oyuncu(k.sahip) : null, a = tkAlici(k), not = (u, y) => `<div class="tk-yetnot" style="--yr:${ULKELER[u].renk}"><b>${YETENEKLER[u].ad}</b> · ${y}</div>`;
+  if (k.tur === "sehir") {
+    if (k.ulke === "Japonya" && yetenekAktif(o, "Japonya")) return not("Japonya", "kule ve kale %20 ucuz");
+    if (k.ulke === "Fransa" && yetenekAktif(o, "Fransa")) return not("Fransa", "kaleliyse kira +%15");
+    if (a && a.kasifIndirim === k.i && yetenekAktif(a, "Portekiz")) return not("Portekiz", "Kâşif'le geldin, %20 indirimli");
+  } else if (k.tur === "ticaret") {
+    if (yetenekAktif(o, "Venedik")) return not("Venedik", "liman kirası +%20");
+    if (a && yetenekAktif(a, "Venedik")) return not("Venedik", "limanı %20 ucuza alırsın");
+    if (yetenekAktif(o, "İngiltere")) return not("İngiltere", "sahibi buraya gelince para alır");
+  }
+  return "";
+}
 function tapuHTML(k) {
   if (k.tur === "sehir") {
     // tapu kartı: renk bandı, şehir adı, fiyat, kule/kale kiraları, altta yapı maliyetleri
@@ -2651,9 +2805,10 @@ function tapuHTML(k) {
     return `<div class="tapu-kart">
       <div class="tk-bant" style="background:${renkOf(k.ulke)}"></div>
       <div class="tk-ad">${k.ad}</div>
-      <div class="tk-fiyat">${para(k.fiyat)}</div>
+      <div class="tk-fiyat">${tkFiyat(k)}</div>
       <div class="tk-baslik">Kira</div><table class="tk-kira">${satirlar.map((r, j) => `<tr class="${j === simdi ? "simdi" : ""} ${j === 1 ? "ayrac" : ""}"><td class="tk-no">${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("")}</table>
-      <div class="tk-alt-baslik">Yapı fiyatları</div><div class="tk-alt tk-yapi"><span>${ki}<b>Kule</b> ${para(u.kule)}</span><span>${ka}<b>Kale</b> ${para(u.kale)}</span></div>
+      <div class="tk-alt-baslik">Yapı fiyatları</div><div class="tk-alt tk-yapi"><span>${ki}<b>Kule</b> ${tkYapi(k, 1)}</span><span>${ka}<b>Kale</b> ${tkYapi(k, 5)}</span></div>
+      ${tkYetNot(k)}
     </div>${k.sahip === null ? "" : `<div class="tk-sahip">Sahibi: <b>${oyuncu(k.sahip).ad}</b></div>`}`;
   }
   if (k.tur === "ticaret") {
@@ -2663,9 +2818,10 @@ function tapuHTML(k) {
     return `<div class="tapu-kart liman-kart">
       <div class="tk-bant lk-bant"></div>
       <div class="tk-ad">${k.ad}</div>
-      <div class="tk-fiyat">${para(AYAR.limanFiyati)}</div>
+      <div class="tk-fiyat">${tkFiyat(k)}</div>
       <div class="tk-baslik">Liman kirası</div><table class="tk-kira">${AYAR.limanKiralari.map((r, j) => `<tr class="${j === n ? "simdi" : ""}"><td class="tk-no">${j + 1}</td><td>Liman</td><td>${r}</td></tr>`).join("")}</table>
       <div class="tk-alt-baslik">Mare Mercatorum</div><div class="tk-alt lk-not">Venedik şehirleri ve 4 liman<br>aynı oyuncudaysa çatı kurulur</div>
+      ${tkYetNot(k)}
     </div>${k.sahip === null ? "" : `<div class="tk-sahip">Sahibi: <b>${oyuncu(k.sahip).ad}</b></div>`}`;
   }
   const aciklama = {baslangic:`Her geçişte +${para(AYAR.baslangicBonusu)}.`, surgun:"Sadece ziyaret. Sürgüne şans kartıyla ya da üst üste 3 çiftle gidilir.",
@@ -2732,7 +2888,7 @@ function render() {
     if (G.faz === "zar") {
       if (p.surgunde) {
         eylem = `<button class="btn altin" onclick="zarAt()">🎲 ${t("cift_icin_at")} (${p.surgunTur + 1}/${AYAR.surgunMaksTur})</button>
-          <button class="btn" ${p.para < AYAR.surgunCikisUcreti ? "disabled" : ""} onclick="surguneOde()">${t("ode_cik", {n: AYAR.surgunCikisUcreti})}</button>
+          <button class="btn" ${p.para < surgunUcreti(p) ? "disabled" : ""} onclick="surguneOde()">${t("ode_cik", {n: surgunUcreti(p)})}</button>
           ${p.af ? `<button class="btn" onclick="afKullan()">${t("af_mektubu")}</button>` : ""}`;
       } else eylem = `<button class="btn altin" onclick="zarAt()">🎲 ${t("zar_at")}<kbd>${t("bosluk")}</kbd></button>`;
     } else if (G.faz === "tekrar") eylem = `<button class="btn altin" onclick="zarAt()">🎲 ${t("tekrar_at")}<kbd>${t("bosluk")}</kbd></button>`;
@@ -2755,7 +2911,7 @@ function render() {
     if (bekleyen.tur === "satin") {
       kutu = tapuHTML(v.k);
       kutuBtn = p.bot ? `<i>${p.ad} düşünüyor…</i>` :
-        `<button class="btn altin" onclick="cevapla(true)">${t("satin_al")} · ${para(fiyatOf(v.k))}</button><button class="btn gri" onclick="cevapla(false)">${t("gec")}</button>`;
+        `<button class="btn altin" onclick="cevapla(true)">${t("satin_al")} · ${para(alisFiyati(p, v.k))}</button><button class="btn gri" onclick="cevapla(false)">${t("gec")}</button>`;
     } else if (bekleyen.tur === "kart") {
       kutu = `<div class="sans-cevir"><div class="sans-ic"><div class="sans-arka">${SIMGELER.sans}<div>ŞANS</div></div><div class="sans-on">${sansKartHTML(v.kart)}</div></div></div>`;
       kutuBtn = p.bot ? `<i>${p.ad} kartı okuyor…</i>` : `<button class="btn altin" onclick="cevapla(true)">${t("tamam")}<kbd>${t("bosluk")}</kbd></button>`;
@@ -2801,12 +2957,14 @@ function render() {
     el.style.setProperty("--pr", o.renk);
     el.innerHTML = `<div class="kt-logo">${piyonHTML(o, sirada ? "aktif" : "")}</div>
       <div class="kt-para">${desteHTML(o.para)}${para(o.para)}</div>
-      <div class="kt-isim">${o.ad}</div>
+      <div class="kt-isim">${o.ad}${o.yetenek && !o.iflas ? `<span class="kt-yet ${yetenekAktif(o, o.yetenek) ? "" : "pasif"}" style="--yr:${ULKELER[o.yetenek].renk}" title="${o.yetenek} · ${YETENEKLER[o.yetenek].ad}: ${YETENEKLER[o.yetenek].acik}${yetenekAktif(o, o.yetenek) ? "" : " (şu an kapalı: ülkenin bir şehri elinden çıktı)"}">${YETENEKLER[o.yetenek].ad}</span>` : ""}</div>
       ${catilarOf(o).map(c => `<div class="kt-cati">${c}</div>`).join("")}
       <div class="kt-tapular">${o.iflas ? "" : G.kareler.filter(k => k.sahip === o.id).map(k => `<div class="tc ${k.tur === "sehir" && tamSet(o.id, k.ulke) ? "tam" : ""}" title="${k.ad}" onclick="kareTikla(${k.i})"><div class="tc-b" style="background:${k.tur === "sehir" ? renkOf(k.ulke) : "#3b2f22"}"></div><div class="tc-a">${k.tur === "ticaret" ? "⚓" : k.ad.slice(0, 3)}</div>${k.seviye ? `<div class="tc-y">${yapiHTML(k)}</div>` : ""}</div>`).join("")}</div>
       <div class="kt-durum">${o.iflas ? "İflas etti" : [o.surgunde ? `⛓ Sürgünde (${o.surgunTur}/${AYAR.surgunMaksTur})` : "", o.sonrakiKira ? `<span title="Sahipli ilk şehirde kira ${o.sonrakiKira > 1 ? "2 katı" : "yarı"}">${o.sonrakiKira > 1 ? "🎪×2" : "🤝½"}</span>` : "", ...Object.entries(SAKLANAN).filter(([k]) => o[k] > 0).map(([k, v]) => `<span title="${v.aciklama}">${v.simge}${o[k] > 1 ? "×" + o[k] : ""}</span>`)].filter(Boolean).join(" · ")}</div>`;
   }
   if (insaAcik) insaPenceresi();
+  const ts = document.getElementById("turSayac");
+  if (ts) { const sn = G.ayar && G.ayar.turSiniri; ts.style.display = sn ? "" : "none"; if (sn) ts.textContent = `Tur ${Math.min(G.raund || 1, sn)} / ${sn}`; }
   paraAkisi();
 }
 
@@ -2819,7 +2977,7 @@ function insaPenceresi() {
   const izin = !mesgul && !bekleyen;
   pencereAc(`<h2>İnşa et / sat</h2><p class="not" style="text-align:center">${p.ad} · ${para(p.para)} · Kuleler eşit dağılmalı; 4 kuleden sonra kale gelir. Yapılar %70 fiyatına satılır.</p>
     ${ulkeler.map(u => ulkeKareleri(u).map(k => {
-      const sonraki = k.seviye < 5 ? yapiMaliyeti(k, k.seviye + 1) : null;
+      const sonraki = k.seviye < 5 ? insaMaliyeti(p, k, k.seviye + 1) : null;
       return `<div class="insa-satir"><span class="renk-kutu" style="background:${renkOf(u)}"></span><span class="ad">${k.ad}</span>
         <span>${k.seviye === 5 ? "🏰" : "♜".repeat(k.seviye) || "—"}</span><span class="not">kira ${kira(k)}</span>
         <button ${izin && insaEdilebilir(p, k) ? "" : "disabled"} onclick="insaTikla(${k.i})">+ ${sonraki ?? ""}</button>
@@ -2903,7 +3061,9 @@ function kurulumGoster() {
       <select id="kseviye">${BOT_SEVIYELERI.map(v => `<option ${v === kurulumSeviye ? "selected" : ""}>${v}</option>`).join("")}</select></div>
     <div class="k-izgara">${kartlar}</div>
     <div id="khata" style="color:#a02020;text-align:center;min-height:20px"></div>
+    <div class="k-ayar"><button class="btn" onclick="ayarlarAc(false)">Ayarlar</button><span class="k-oz" id="kozet"></span></div>
     <div style="text-align:center"><button class="btn altin" onclick="kurulumBasla()">⚔ Oyunu başlat</button></div>`);
+  kurulumOzet();
   kurulumCiz();
 }
 function kurulumCiz() {
@@ -2961,13 +3121,207 @@ function kurallariGoster() {
       <li><b>Kâşif:</b> ${AYAR.kasifUcreti} ödeyip başka bir kareye gidebilirsin; başka oyuncuların şehir ve limanlarına ve Vergi'ye gidilmez. Başlangıç'tan geçersen bonusunu alırsın. <b>Kervansaray:</b> dinlenme.</li>
       <li><b>Kısayol:</b> Boşluk ya da Enter ana butona basar (zar at, satın al, tamam, turu bitir).</li>
       <li><b>Takas:</b> Kendi sıranda, zarı atmadan önce "🤝 Takas" ile şehir, para ve saklanan kart takas edebilirsin. Üstünde kule ya da kale olan şehir takas edilemez. Bilgisayar oyuncuları ilk 5 turda takas yapmaz.</li>
-      <li>Borcunu ödeyemezsen borç ekranı açılır: hangi kuleyi (%70) ya da şehri (yarı fiyatına) kasaya satacağını sen seçersin, takas da teklif edebilirsin; yine yetmezse iflas edersin. Son kalan oyuncu kazanır ya da "Oyunu bitir" deyince en zengin oyuncu kazanır.</li>
+      <li>Borcunu ödeyemezsen borç ekranı açılır: hangi kuleyi (%70) ya da şehri (yarı fiyatına) kasaya satacağını sen seçersin, takas da teklif edebilirsin; yine yetmezse iflas edersin. Oyunun nasıl biteceği <b>Ayarlar</b>'dan seçilir: varsayılan olarak <b>3 çatı</b> kuran (Roma da sayılır) anında kazanır. Kimse kuramazsa son kalan oyuncu kazanır ya da "Oyunu bitir" deyince en zengin oyuncu kazanır.</li>
     </ul>
     <p class="not">Çatılar: ${catilar}</p>
     <h3>Şehirler <span class="not">(satın alma fiyatları GEÇİCİ)</span></h3>
     <table><tr><th>Şehir</th><th>Ülke</th><th>Fiyat</th><th>Boş</th><th>Tam set</th><th>1 kule</th><th>2 kule</th><th>3 kule</th><th>4 kule</th><th>Kale</th><th>Kule / Kale fiyatı</th></tr>${satir}</table>
     <p class="not">Limanlar (Ivory Coast, Malaka, Cebelitarık, Alexandria): tanesi ${AYAR.limanFiyati}; kira ${AYAR.limanKiralari.join(" / ")} (sahip olunan liman sayısına göre).</p>
     <div style="text-align:center"><button class="btn" onclick="pencereKapat()">Kapat</button></div>`);
+}
+
+
+/* =====================================================================
+   1.4 KURALLAR VE SEÇENEKLER: oyun ayarları, ülke yetenekleri, kazanma
+   koşulu, hızlı oyun ve oyun sonu istatistikleri
+   ===================================================================== */
+const VARSAYILAN_SECENEK = {mod: "3cati", romaCati: true, turSiniri: 0, rastgele: false, rastgeleSayi: 2,
+  baslangicParasi: 1500, baslangicBonusu: 150, surgunCikisUcreti: 200, yetenek: false};
+let SECENEK = (() => { try { return {...VARSAYILAN_SECENEK, ...JSON.parse(localStorage.getItem("roe_secenek") || "{}")}; } catch (e) { return {...VARSAYILAN_SECENEK}; } })();
+function secenekKaydet() { try { localStorage.setItem("roe_secenek", JSON.stringify(SECENEK)); } catch (e) {} }
+const TUR_SECENEKLERI = [0, 15, 25, 40];
+
+const YETENEKLER = {
+  "Portekiz":  {ad: "Keşifler Çağı",      acik: "Kâşif ücretsiz; Kâşif'le gidilen boş şehir %20 indirimli"},
+  "İspanya":   {ad: "Hazine Filosu",      acik: "Başlangıç'tan her geçişte +50 R//"},
+  "Rusya":     {ad: "Sibirya",            acik: "Sürgün'den ücretsiz çıkış; başkalarının Sürgün ücretinin %25'i sana"},
+  "Japonya":   {ad: "Meiji",              acik: "Japon şehirlerinde kule ve kale %20 ucuz"},
+  "İngiltere": {ad: "Kraliyet Donanması", acik: "Kendi limanına gelince 50 R// (3 limanın varsa 75, 4 limanın varsa 100)"},
+  "Fransa":    {ad: "Versailles",         acik: "Fransız kaleli şehirlerinde kira +%15"},
+  "Venedik":   {ad: "Tüccar Cumhuriyeti", acik: "Liman alımı %20 ucuz, liman kirası +%20"},
+  "Roma":      {ad: "Pax Romana",         acik: "Başkalarının vergisinin %20'si sana; kendi vergine %20 indirim (en çok 200)"},
+};
+// yetenek: oyuncunun ilk formladığı ülke; ülkenin bir şehri elden çıkarsa kapanır, geri gelince açılır
+const yetenekAktif = (p, u) => !!(p && G && G.ayar && G.ayar.yetenek && p.yetenek === u && !p.iflas && tamSet(p.id, u));
+const yetenekSahibi = u => G.oyuncular.find(o => yetenekAktif(o, u));
+// satın alma fiyatı: Venedik limanları %20 ucuz alır, Portekiz Kâşif'le gittiği boş şehri %20 ucuz alır
+function alisFiyati(p, k) {
+  let f = fiyatOf(k);
+  if (k.tur === "ticaret" && yetenekAktif(p, "Venedik")) f = Math.round(f * .8);
+  if (k.tur === "sehir" && p.kasifIndirim === k.i && yetenekAktif(p, "Portekiz")) f = Math.round(f * .8);
+  return f;
+}
+// inşa maliyeti: Japonya'nın sahibi Japon şehirlerinde %20 ucuz diker
+const insaMaliyeti = (p, k, sv) => Math.round(yapiMaliyeti(k, sv) * (k.ulke === "Japonya" && yetenekAktif(p, "Japonya") ? .8 : 1));
+const kasifUcreti = p => yetenekAktif(p, "Portekiz") ? 0 : AYAR.kasifUcreti;
+const surgunUcreti = p => yetenekAktif(p, "Rusya") ? 0 : AYAR.surgunCikisUcreti;
+// başkası Sürgün ücreti ödeyince Rusya'nın sahibi %25'ini kasadan alır
+function surgunPayi(p, ucret) {
+  const r = yetenekSahibi("Rusya");
+  if (r && r !== p && ucret > 0) { const pay = Math.round(ucret * .25); r.para += pay; log(`❄ Sibirya: ${r.ad} sürgün ücretinden ${para(pay)} aldı.`); }
+}
+
+/* ---------- istatistik ---------- */
+function istKur() {
+  G.ist = {oy: G.oyuncular.map(() => ({kiraAldi: 0, kiraOdedi: 0, vergi: 0, sans: 0, surgun: 0, insa: 0, kasif: 0, sehir: {}})),
+           kare: G.kareler.map(() => ({gelis: 0, kira: 0})), servet: [G.oyuncular.map(o => servet(o))]};
+}
+const ist = p => G.ist && p ? G.ist.oy[p.id] : null;
+function istKira(p, s, k, m) {
+  if (!G.ist) return;
+  ist(p).kiraOdedi += m; ist(s).kiraAldi += m; G.ist.kare[k.i].kira += m;
+  ist(s).sehir[k.i] = (ist(s).sehir[k.i] || 0) + m;
+}
+
+/* ---------- rastgele başlangıç tapuları ---------- */
+// kimseye tam bir ülke ya da dört limanın hepsi düşmeyecek şekilde dağıtılır
+function tapulariDagit(sayi) {
+  const oy = G.oyuncular, tapular = G.kareler.filter(k => k.tur === "sehir" || k.tur === "ticaret");
+  const kisi = sayi === 0 ? Math.floor(tapular.length / oy.length) : Math.min(sayi, Math.floor(tapular.length / oy.length));
+  for (let dene = 0; dene < 4000; dene++) {
+    const kar = [...tapular].sort(() => Math.random() - .5);
+    tapular.forEach(k => k.sahip = null);
+    oy.forEach((o, j) => kar.slice(j * kisi, (j + 1) * kisi).forEach(k => k.sahip = o.id));
+    const tam = oy.some(o => Object.keys(ULKELER).some(u => tamSet(o.id, u)) || G.kareler.filter(k => k.tur === "ticaret").every(k => k.sahip === o.id));
+    if (!tam) break;
+  }
+  oy.forEach(o => { o.formlar = []; });
+  log(`📜 Tapular rastgele dağıtıldı: herkese ${kisi} tapu.`);
+}
+
+/* ---------- kazanma koşulu ---------- */
+const gerekenCati = () => G.ayar.mod === "2cati" ? 2 : G.ayar.mod === "3cati" ? 3 : 0;
+const sayilanCatilar = o => catilarOf(o).filter(c => c !== "Roma" || G.ayar.romaCati);
+// zafere bir çatı kalan oyuncu (botlar ona tapu vermez)
+const zaferYakin = o => !!(o && G.ayar && gerekenCati() && !o.iflas && sayilanCatilar(o).length >= gerekenCati() - 1);
+function zaferKontrol() {
+  if (!G || G.bitti || !G.ayar) return false;
+  const n = gerekenCati(); if (!n) return false;
+  const k = G.oyuncular.find(o => !o.iflas && sayilanCatilar(o).length >= n);
+  if (k) { oyunuBitir(k, "cati"); return true; }
+  G.uyari = G.uyari || {};
+  for (const o of G.oyuncular) {
+    const c = sayilanCatilar(o).length;
+    if (!o.iflas && c === n - 1 && (G.uyari[o.id] || 0) < c) { G.uyari[o.id] = c; zaferUyarisi(o, c, n); }
+  }
+  return false;
+}
+function zaferUyarisi(o, c, n) {
+  log(`⚠ Dikkat: ${o.ad} ${c}. çatısını kurdu, bir çatı daha kurarsa oyunu kazanır!`);
+  const e = document.createElement("div"); e.className = "zafer-uyari"; e.style.setProperty("--pr", o.renk);
+  e.innerHTML = `<div class="zu-ust">DİKKAT</div><div class="zu-ad"><i class="zu-nokta"></i><b>${o.ad}</b></div>
+    <div class="zu-yazi">${c} çatı kurdu. Bir çatı daha kurarsa <b>oyunu kazanır!</b></div>
+    <div class="zu-cati">${sayilanCatilar(o).map(x => `<span>${x === "Roma" ? "Roma İmparatorluğu" : x}</span>`).join("")}</div>`;
+  document.body.appendChild(e); setTimeout(() => e.remove(), 4200);
+}
+
+/* ---------- ayarlar penceresi ---------- */
+let ayTaslak = null, aySekme = 0, ayKilit = false;
+const AY_SEKMELER = ["Kazanma koşulu", "Hızlı oyun", "Ev kuralları", "Ülke yetenekleri"];
+function ayarlarAc(oyunIci = false) {
+  ayKilit = oyunIci && G && !G.bitti;
+  ayTaslak = {...(ayKilit ? G.ayar : SECENEK)};
+  aySekme = 0; ayCiz();
+}
+function ayarlarKapat() { document.getElementById("ayarlar").innerHTML = ""; ayTaslak = null; }
+function aySec(anahtar, deger) { if (ayKilit) return; ayTaslak[anahtar] = deger; ayCiz(); }
+function ayVarsayilan() { if (ayKilit) return; ayTaslak = {...VARSAYILAN_SECENEK}; ayCiz(); }
+function ayKaydet() { SECENEK = {...ayTaslak}; secenekKaydet(); ayarlarKapat(); kurulumOzet(); }
+function ayCiz() {
+  const T = ayTaslak, sec = (anahtar, ops) => `<span class="sec">${ops.map(([v, y]) => `<button class="${T[anahtar] === v ? "on" : ""}" onclick="aySec('${anahtar}', ${JSON.stringify(v).replace(/"/g, "&quot;")})">${y}</button>`).join("")}</span>`;
+  const an = anahtar => `<button class="anahtar ${T[anahtar] ? "on" : ""}" onclick="aySec('${anahtar}', ${!T[anahtar]})"></button>`;
+  const ayar = (b, a, k) => `<div class="ayar"><div class="m"><h4>${b}</h4><p>${a}</p></div>${k}</div>`;
+  let ic = "";
+  if (aySekme === 0) {
+    const catilar = TUM_CATILAR().map(c => {
+      const ul = catiUlkeleri(c), ad = c === "Roma" ? "Roma İmparatorluğu" : c === "Angevin" ? "Angevin İmparatorluğu" : c;
+      const alt = c === "Mare Mercatorum" ? ul.join(" + ") + " + 4 liman" : c === "Roma" ? "Roma ve Konstantiniyye" : ul.join(" + ");
+      return `<div class="ct ${c === "Roma" && !T.romaCati ? "kapali" : ""}"><div class="renk">${ul.map(u => `<i style="background:${ULKELER[u].renk}"></i>`).join("")}</div><b>${ad}</b><span>${alt}</span></div>`;
+    }).join("");
+    ic = `<h3>Kazanma koşulu</h3>` +
+      ayar("Mod", "Son kalan: herkes iflas edene kadar. 2 veya 3 çatı: o kadar çatı kuran anında kazanır; kimse kuramazsa son kalan kazanır.",
+        sec("mod", [["son", "Son kalan"], ["2cati", "2 çatı"], ["3cati", "3 çatı"]])) +
+      ayar("Roma çatı sayılır", "Kapalıysa Roma İmparatorluğu kazanma sayısına girmez.", an("romaCati")) +
+      `<div class="cati-bas">Çatılar</div><div class="catilar">${catilar}</div>
+       <p class="cnot">Bir çatıyı oluşturan bütün şehirler aynı oyuncudaysa çatı kurulur ve o şehirlerin kirası 1,5 katına çıkar.</p>`;
+  } else if (aySekme === 1) {
+    ic = `<h3>Hızlı oyun</h3>` +
+      ayar("Tur sınırı", "Sınır dolunca para ve mülk değeri toplamı en yüksek olan kazanır. Bir tur, herkesin birer kez oynamasıdır.",
+        sec("turSiniri", TUR_SECENEKLERI.map(v => [v, v ? String(v) : "Yok"]))) +
+      ayar("Rastgele başlangıç tapuları", "Oyun başında tapular oyunculara rastgele dağıtılır. Kimseye tam bir ülke düşmez.", an("rastgele")) +
+      (T.rastgele ? `<div class="alt-ayar"><div class="m"><h4>Oyuncu başına tapu</h4><p>Hepsi: bütün tapular oyunculara eşit dağıtılır, artan tapular bankada kalır.</p></div>${sec("rastgeleSayi", [[1, "1"], [2, "2"], [3, "3"], [4, "4"], [0, "Hepsi"]])}</div>` : "");
+  } else if (aySekme === 2) {
+    ic = `<h3>Ev kuralları</h3>` +
+      ayar("Başlangıç parası", "Her oyuncunun oyuna başladığı para.", sec("baslangicParasi", [1000, 1500, 2000, 2500].map(v => [v, v.toLocaleString("tr-TR")]))) +
+      ayar("Başlangıç bonusu", "Başlangıç karesinden her geçişte alınan para.", sec("baslangicBonusu", [100, 150, 200].map(v => [v, String(v)]))) +
+      ayar("Sürgün çıkış ücreti", "Sürgün'den erken çıkmak için ödenen para.", sec("surgunCikisUcreti", [100, 200, 300].map(v => [v, String(v)])));
+  } else {
+    ic = `<h3>Ülke yetenekleri</h3>` +
+      ayar("Yetenekler", "Bir ülkeyi formlayan oyuncu o ülkenin yeteneğini kazanır. Her oyuncu sadece ilk formladığı ülkenin yeteneğini alır; ülkenin bir şehri elden çıkarsa yetenek kapanır.", an("yetenek")) +
+      `<div class="yet-k ${T.yetenek ? "" : "kapali"}"><div class="yet">${Object.entries(YETENEKLER).map(([u, y]) => `<div style="--r:${ULKELER[u].renk}"><b>${u} · ${y.ad}</b>${y.acik}</div>`).join("")}</div></div>`;
+  }
+  const degisen = Object.keys(VARSAYILAN_SECENEK).filter(k => T[k] !== VARSAYILAN_SECENEK[k] && !(k === "rastgeleSayi" && !T.rastgele)).length;
+  const kilit = ayKilit ? `<div class="kilitn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7a5a12" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Oyun sürerken ayarlar değiştirilemez. Yeni bir oyunda değiştirebilirsin.</div>` : "";
+  const alt = ayKilit ? `<div class="sag"><button class="btn altin" onclick="ayarlarKapat()">Kapat</button></div>`
+    : `<button class="btn" onclick="ayVarsayilan()">Varsayılana dön</button><span class="ozet">${degisen ? "Değişen ayar: " + degisen : "Tüm ayarlar varsayılan"}</span>
+       <div class="sag"><button class="btn" onclick="ayarlarKapat()">İptal</button><button class="btn altin" onclick="ayKaydet()">Kaydet</button></div>`;
+  const icEl = document.querySelector("#ay .ic"), kay = icEl && aySekmeOnce === aySekme ? icEl.scrollTop : 0; aySekmeOnce = aySekme;
+  document.getElementById("ayarlar").innerHTML = `<div class="perde"><div id="ay" class="${ayKilit ? "salt" : ""}">
+    <div class="bas"><h2>Oyun Ayarları</h2><span>Klasik harita</span></div>
+    <div class="ana"><div class="yan">${AY_SEKMELER.map((a, i) => `<button class="${i === aySekme ? "on" : ""}" onclick="aySekme=${i};ayCiz()">${a}</button>`).join("")}</div>
+    <div class="ic">${kilit}${ic}</div></div><div class="alt">${alt}</div></div></div>`;
+  document.querySelector("#ay .ic").scrollTop = kay;
+}
+let aySekmeOnce = -1;
+// kurulum ekranında seçili ayarların kısa özeti
+function ayarOzeti(A = SECENEK) {
+  const p = [A.mod === "son" ? "Son kalan kazanır" : `${A.mod === "2cati" ? 2 : 3} çatı kuran kazanır${A.romaCati ? "" : " (Roma hariç)"}`];
+  if (A.turSiniri) p.push(`${A.turSiniri} tur`);
+  if (A.rastgele) p.push(`rastgele tapular (${A.rastgeleSayi || "hepsi"})`);
+  if (A.baslangicParasi !== 1500) p.push(`başlangıç ${A.baslangicParasi.toLocaleString("tr-TR")}`);
+  if (A.baslangicBonusu !== 150) p.push(`bonus ${A.baslangicBonusu}`);
+  if (A.surgunCikisUcreti !== 200) p.push(`sürgün ${A.surgunCikisUcreti}`);
+  if (A.yetenek) p.push("ülke yetenekleri açık");
+  return p.join(" · ");
+}
+function kurulumOzet() { const e = document.getElementById("kozet"); if (e) e.textContent = ayarOzeti(); }
+
+/* ---------- oyun sonu istatistik ekranı ---------- */
+function istatistikGoster() {
+  if (!G || !G.ist) return;
+  const oy = G.oyuncular, I = G.ist;
+  const enKazancli = o => { const e = Object.entries(ist(o).sehir).sort((a, b) => b[1] - a[1])[0]; return e ? `${G.kareler[e[0]].ad} (${para(e[1])})` : "—"; };
+  const satir = (b, f) => `<tr><td>${b}</td>${oy.map(o => `<td>${f(o)}</td>`).join("")}</tr>`;
+  const tablo = `<table class="ist-tablo"><tr><th></th>${oy.map(o => `<th><i style="background:${o.renk}"></i>${o.ad}</th>`).join("")}</tr>
+    ${satir("Kira aldı", o => para(ist(o).kiraAldi))}${satir("Kira ödedi", o => para(ist(o).kiraOdedi))}${satir("En kazançlı şehri", enKazancli)}
+    ${satir("Vergi ödedi", o => para(ist(o).vergi))}${satir("Dikilen kule ve kale", o => ist(o).insa)}${satir("Şans kartı", o => ist(o).sans)}
+    ${satir("Sürgün", o => ist(o).surgun)}${satir("Kâşif yolculuğu", o => ist(o).kasif)}${satir("Son servet", o => o.iflas ? "iflas" : para(servet(o)))}</table>`;
+  // servet grafiği
+  const S = I.servet, W = 700, H = 200, m = 44, enCok = Math.max(1, ...S.flat());
+  const x = i => m + (W - m - 10) * (S.length > 1 ? i / (S.length - 1) : 0), y = v => H - 22 - (H - 34) * v / enCok;
+  const cizgiler = oy.map((o, j) => `<polyline fill="none" stroke="${o.renk}" stroke-width="2.5" stroke-linejoin="round" points="${S.map((r, i) => `${x(i).toFixed(1)},${y(r[j]).toFixed(1)}`).join(" ")}"/>`).join("");
+  const izgara = [0, .5, 1].map(q => `<line x1="${m}" x2="${W - 10}" y1="${y(enCok * q)}" y2="${y(enCok * q)}" stroke="#e6d9b8"/><text x="${m - 4}" y="${y(enCok * q) + 4}" text-anchor="end" font-size="10" fill="#8a7a5a">${Math.round(enCok * q).toLocaleString("tr-TR")}</text>`).join("");
+  const grafik = `<div class="ist-grafik"><svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">${izgara}${cizgiler}<text x="${W - 10}" y="${H - 6}" text-anchor="end" font-size="10" fill="#8a7a5a">tur ${S.length - 1}</text></svg></div>`;
+  // ödüller
+  const en = (f, bas, acik) => { const o = [...oy].sort((a, b) => f(b) - f(a))[0]; return f(o) > 0 ? `<div style="--r:${o.renk}"><b>${bas}</b>${o.ad} · ${acik(f(o))}</div>` : ""; };
+  const kareEn = I.kare.map((v, i) => ({...v, i})).sort((a, b) => b.kira - a.kira)[0], gelisEn = I.kare.map((v, i) => ({...v, i})).filter(v => v.i !== 0).sort((a, b) => b.gelis - a.gelis)[0];
+  const oduller = [en(o => ist(o).kiraAldi, "Toprak Ağası", v => `${para(v)} kira topladı`), en(o => ist(o).insa, "Usta Mimar", v => `${v} yapı dikti`),
+    en(o => ist(o).vergi, "Hazinenin Dostu", v => `${para(v)} vergi ödedi`), en(o => ist(o).surgun, "Sürgün Müdavimi", v => `${v} kez sürgüne gitti`),
+    en(o => ist(o).kasif, "Büyük Kâşif", v => `${v} yolculuk yaptı`), en(o => ist(o).sans, "Şans Avcısı", v => `${v} kart çekti`),
+    kareEn && kareEn.kira ? `<div style="--r:#c99a2e"><b>Altın Şehir</b>${G.kareler[kareEn.i].ad} · ${para(kareEn.kira)} kira getirdi</div>` : "",
+    gelisEn && gelisEn.gelis ? `<div style="--r:#7a5a12"><b>En Kalabalık Kare</b>${G.kareler[gelisEn.i].ad} · ${gelisEn.gelis} kez gelindi</div>` : ""].join("");
+  pencereAc(`<h2>Oyun İstatistikleri</h2>${tablo}<h3>Servet</h3>${grafik}<h3>Ödüller</h3><div class="ist-oduller">${oduller}</div>
+    <div style="text-align:center"><button class="btn altin" onclick="kurulumGoster()">Yeni oyun</button> <button class="btn gri" onclick="oyunuBitirEkrani()">Geri</button></div>`);
 }
 
 tahtaKur();

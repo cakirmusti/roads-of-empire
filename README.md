@@ -25,6 +25,9 @@ Ya da `index.html` dosyasını indirip çift tıkla. İnternet bağlantısı ger
 - Kağıt para animasyonları: kira ödemesi kiracıdan kareye, oradan mülk sahibine gider
 - Mülke göre vergi ve tarihî bayraklarla kutlama ekranları
 - Para birimi: Rotum (R//) ve Venedik Dukatı
+- Oyun ayarları: kazanma koşulu (son kalan, 2 çatı, 3 çatı), hızlı oyun (tur sınırı, rastgele başlangıç tapuları) ve ev kuralları (başlangıç parası, bonus, Sürgün ücreti)
+- 8 ülke yeteneği: bir ülkeyi ilk formlayan oyuncu o ülkenin yeteneğini kazanır (ayarlardan açılır)
+- Oyun sonu istatistikleri: kira, ziyaret, en kazançlı şehir, servet grafiği ve ödüller
 
 ## Nasıl yapıldı
 
@@ -36,6 +39,7 @@ Roads of Empire'ı ben tasarladım. Oyunun kodunu Anthropic'in yapay zekâsı **
 
 ## Sürümler
 
+- **1.4 Kurallar ve Seçenekler** — yeni Ayarlar penceresi (Kazanma koşulu, Hızlı oyun, Ev kuralları, Ülke yetenekleri); kazanma koşulu seçimi: son kalan, 2 çatı ya da 3 çatı (Roma çatı sayılır); hızlı oyun: 15/25/40 tur sınırı ve rastgele başlangıç tapuları; başlangıç parası, Başlangıç bonusu ve Sürgün ücreti ayarlanabilir; 8 ülke yeteneği (Keşifler Çağı, Hazine Filosu, Sibirya, Meiji, Kraliyet Donanması, Versailles, Tüccar Cumhuriyeti, Pax Romana); bir çatı kalınca "Dikkat" uyarısı; tapularda indirimli fiyatlar; oyun sonu istatistikleri ve servet grafiği; ayarlar oyun başladıktan sonra değiştirilemez
 - **1.3 Görsellik** — Rus İmparatorluğu, Japonya, Asya'nın Efendileri, Angevin ve İberya için yeni formlama haritaları ve bayraklar; yeni tapu kartları (kule ve kale fiyatlarıyla); yeni kule, kale ve kare simgeleri; kağıt para ve kira ödeme animasyonu; botların borç satış ekranı; logo tahtanın ortasında; sade butonlar ve sadece Boşluk kısayolu; tapu kartı açılış ve kapanış animasyonu; masadaki tapuların koltuklara sığması; takas limiti kalktı, botlar ilk 5 tur takas yapmaz; Zar at butonunun tıklanmaması düzeltildi; sosyal medya önizleme görseli
 - **1.2 Takas** — oyuncular arası takas (ilk 5 tur kapalı, sadece zar atmadan önce) ve takas yapan botlar; borç ekranı (kule ve kale %70'ine, şehir yarı fiyatına satılır); mülk değerinin %10'u kadar vergi (en az 50, en çok 1.000, tapusuz oyuncu ödemez) ve yeni vergi kartı; Şans destesi 54 karta çıktı (Panayır, Ahi misafirliği, Savaş tazminatı, İsyan ve saklanabilen kartlar); iflas ekranı; Kâşif yolculuğu animasyonu, Başlangıç bonusu ve yeni kısıtları; zar atılınca varış yerinin görünmesi; daha koyu kira bantları; yeni tapu kartları; Roma İmparatorluğu adı ve net bayraklar
 - **1.1** — dar pencerede piyon seçimi ve tapular düzeldi; başlangıç parası 1.500, Başlangıç bonusu 150; akıllı bilgisayar oyuncuları ve zorluk seviyeleri; Merchants' Center; karelerde fiyat/kira bandı; oyuncu rengi seçimi; formlamada kira artış listesi; Japonya'nın rengi pembe; Rio de Janeiro

@@ -1,0 +1,16 @@
+{
+  "name": "Roads of Empire",
+  "short_name": "Roads of Empire",
+  "description": "Tarih temalı, Monopoly tarzı tahta oyunu",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#140c06",
+  "theme_color": "#24160c",
+  "lang": "tr",
+  "icons": [
+    {"src": "ikon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
